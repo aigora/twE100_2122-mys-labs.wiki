@@ -18,7 +18,7 @@ void RecorrerLab (a[][])
 
 Mediante las 4 primeras funciones dependiendo lo elegido en el menu por el usuario, se imprimira un diferente laberinto y por tanto con dificultades diferentes. La a y la b indican el tamaño de la matriz que irá aumentando segun la dificultad desde una matriz 20x20 hasta una 100x
 
-La ultima función implementada en las 4 primeras, permite imprimir un trozo al rededor del jugador y el movimiento del mismo mediante las techas a,w,s,d las cuales dirigen al jugador a la salida.
+La ultima función implementada en las 4 primeras, permite imprimir un rango de vision limitado donde el jugador puede ver un maximo de 4 casillas en todas sus direcciones del jugador y el movimiento del mismo mediante las techas a,w,s,d las cuales dirigen al jugador a la salida.
 
 -Mediante la libreria cronometro.h podemos encontrar las siguentes funciones:
 void cronometro(int a)
