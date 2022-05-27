@@ -29,5 +29,8 @@ En esta función no implementada en el programa final, se puede poner en el prog
 
 void historia (int a)
 
-Mediante esta función el programa te cuenta la historia por la cual realizas este laberinto para tener una trama y que el juego se haga mas divertido. Esta libreria ha sido implementada para no tener que escribir muchas lineas en el programa final, y que mediante un fichero lo haga todo
+Mediante esta función el programa te cuenta la historia por la cual realizas este laberinto para tener una trama y que el juego se haga mas divertido. Esta libreria ha sido implementada para no tener que escribir muchas lineas en el programa final, y que mediante un fichero lo haga todo.
 
+
+
+De los contenidos obligatorios del trabajo los vectores de estructura los hemos implementado en el modo competición de forma que te introduce en un vector estructura los distintos jugadores que participan en la partida. Los ficheros que explican la historia y su desenlace y las diferentes funciones nombradas anteriormente.
